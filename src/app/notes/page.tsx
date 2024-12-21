@@ -5,7 +5,7 @@ import prisma from "@/lib/db/prisma";
 import Note from "@/components/Note";
 
 export const metadata: Metadata = {
-  title: "Custom AI ChatBot - Notes",
+  title: "GrowFolio ChatBot - Notes",
 };
 
 type Props = {};

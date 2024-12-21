@@ -9,7 +9,7 @@ export default function AIChatButton() {
   return (
     <>
       <Button onClick={() => setChatBoxOpen(true)}>
-        <Bot size={20} className="mr-2" />
+        <img src="/eddieNoBg.png" alt="chatbot" className="w-6 h-6 mr-2" />
         AI Chat
       </Button>
       <AIChatBox open={chatBoxOpen} onClose={() => setChatBoxOpen(false)} />

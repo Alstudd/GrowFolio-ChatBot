@@ -3,7 +3,7 @@ import React from 'react'
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Custom AI ChatBot - Sign In",
+  title: "GrowFolio ChatBot - Sign In",
 };
 
 type Props = {}

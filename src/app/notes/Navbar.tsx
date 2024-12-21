@@ -22,9 +22,9 @@ export default function NavBar() {
     <>
       <div className="p-4 shadow">
         <div className="m-auto flex max-w-7xl flex-wrap items-center justify-between gap-3">
-          <Link href="/notes" className="flex items-center gap-1">
-            <Image src={logo} alt="logo" width={40} height={40} />
-            <span className="font-bold">Notes-Bot</span>
+          <Link href="/notes" className="flex items-center gap-3">
+            <Image src="/growfolio-lightmode.png" className="rounded-sm" alt="logo" width={40} height={40} />
+            <span className="font-bold">GrowFolio ChatBot</span>
           </Link>
           <div className="flex items-center gap-2">
             <UserButton
