@@ -18,7 +18,7 @@ export default function Home() {
         </span>
       </div>
       <p className="max-w-prose text-center">
-        Hey, I'm Mr. Folio, your GrowFolio AI Assistant. I can help you with your notes and queries related to finance. Click the button below to get started.
+        Hey, I&apos;m Mr. Folio, your GrowFolio AI Assistant. I can help you with your notes and queries related to finance. Click the button below to get started.
       </p>
       <Button size="lg" asChild>
         <Link href="/notes">Open</Link>
