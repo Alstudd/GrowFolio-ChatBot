@@ -7,8 +7,8 @@ import { ThemeProvider } from "./ThemeProvider";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Custom AI Chatbot",
-  description: "Custom AI Chatbot for your notes",
+  title: "GrowFolio Chatbot",
+  description: "GrowFolio Chatbot is an AI Assistant that can help you with your notes and queries related to finance.",
 };
 
 export default function RootLayout({
